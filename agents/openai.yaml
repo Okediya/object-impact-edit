@@ -1,0 +1,4 @@
+interface:
+  display_name: "Object Impact Edit"
+  short_description: "Turn ordinary objects into beat-synced action edits"
+  default_prompt: "Use $object-impact-edit to cut a portal reveal and beat-synced action montage from my object footage."
